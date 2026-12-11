@@ -52,6 +52,8 @@ The repository and its history are public. Keep private family information, unap
 
 The public repository is `MiritLeibaMizrachi/mirit-leiba-mizrachi`. GitHub Pages uses **GitHub Actions** as its publishing source. The checked deployment workflow builds and publishes this project. In `astro.config.mjs`, `site` identifies the account and `base` identifies the project subpath. Keep both aligned with the repository.
 
+For the first deployment on a fork, choose **GitHub Actions** under **Settings → Pages → Source**. If Actions is disabled, enable the workflow on the **Actions** tab. The **Verify and publish memorial** workflow runs on a push to `main` or via **Run workflow** on `main`. After the deploy job succeeds, follow the [live publication check](docs/verification.md#live-publication-check).
+
 ## Ask a coding agent
 
 > Read AGENTS.md. Add only the family-approved text or photograph I provide through the documented content interface. Preserve the exact name מירית ליבה-מזרחי, Hebrew RTL layout, and quiet design. Do not invent facts or add dependencies or tracking. Run the documented checks and verify the production page on mobile and desktop before proposing the change.
