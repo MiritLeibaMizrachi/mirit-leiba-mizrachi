@@ -2,6 +2,15 @@
 
 Preserve the exact name **מירית ליבה-מזרחי**. Use only family-supplied or explicitly approved facts, text, dates, and photographs. The initial approved scope is the name, “לזכרה, באהבה”, and a frame labeled “מקום לתמונה”. Do not invent biography, dates, quotations, or a likeness.
 
+## Required project skills
+
+Each agent must read the applicable [checked-in skills](.agents/README.md) before making changes. If the host does not register project skills, open the local `SKILL.md` files directly; no global installation is required.
+
+- **All site changes:** use [Verify Memorial](.agents/skills/verify-memorial/SKILL.md) and its feature map. Use P-Stack [Maintain Verification](.agents/skills/pstack-maintain-verification-skill/SKILL.md) for changes to mapped behavior or the verification harness, and for pull requests. Use P-Stack [Create Verification](.agents/skills/pstack-create-verification-skill/SKILL.md) only when a new verification skill is needed.
+- **Large, ambiguous work:** use Matt Pocock’s [Wayfinder](.agents/skills/wayfinder/SKILL.md). For architecture changes use [Codebase Design](.agents/skills/codebase-design/SKILL.md); for architecture reviews also use [Improve Codebase Architecture](.agents/skills/improve-codebase-architecture/SKILL.md). Small visual or text edits do not require architecture planning.
+
+For any handoff, include the applicable local skill paths and require the receiving agent to report which skills it used and what it verified. The skill texts do not by themselves authorize publishing, external tracker changes, delegation, or global installation.
+
 ## Content changes
 
 Start with `src/content/memorial.json`. Its only fields are `name`, `dedication`, and `photo`. Keep validation in `src/content/memorial.ts`. Photo files belong in `src/assets/photos/`; use the documented safe filenames. A missing or invalid photograph must fail the build. Do not add a fallback that silently hides a broken content reference.
