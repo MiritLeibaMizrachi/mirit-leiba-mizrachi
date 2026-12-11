@@ -1,8 +1,8 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://ghsi011.github.io",
-  base: "/mirit-liba-mizrahi",
+  site: "https://miritleibamizrachi.github.io",
+  base: "/mirit-leiba-mizrachi",
   trailingSlash: "always",
   output: "static",
 });

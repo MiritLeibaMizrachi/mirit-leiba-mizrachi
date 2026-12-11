@@ -1,14 +1,10 @@
-# Verification result — 2026-11-24
+# Historical verification — 2026-11-24
 
-Status: published at https://ghsi011.github.io/mirit-liba-mizrahi/ . The new public repository belongs to the verified GitHub account `ghsi011`. The original verified bundle was transferred to the authenticated laptop with a matching SHA-256 digest and source commit; the site was not rebuilt from scratch. GitHub Actions ran the complete verification suite with its standard Chromium 159 runtime and deployed successfully.
-
-A live HTTP check returned 200, confirmed the exact approved name, dedication, Hebrew RTL, empty photo state, and absence of client scripts. Both font files and the favicon returned 200. The served HTML matched the original verified production HTML byte for byte. See [live verification data](live-verification.json) and the [first successful workflow](https://github.com/ghsi011/mirit-liba-mizrahi/actions/runs/45383136759).
-
-The sections below retain the initial local verification details. Its temporary browser substitution was no longer needed on GitHub's runner.
+These results refer to the earlier deployment, not this repository’s current Pages URL. [Original report and measured URLs](https://github.com/MiritLeibaMizrachi/mirit-leiba-mizrachi/blob/dbda891f577e4dc986a4e486cad5ba5c0deecfb9/docs/verification-result.md) remain in Git history. For the current deployment, follow [the live publication check](verification.md).
 
 ## Executed checks
 
-`npm ci` completed from the lockfile. `npm run verify` passed with the explicit browser override below. That command ran Astro's checker and the production build, then exercised current content, a forced placeholder, and a supplied geometric photo at widths 320, 390, and 1440 pixels under `/mirit-liba-mizrahi/`.
+`npm ci` completed from the lockfile. `npm run verify` passed with the explicit browser override below. That command ran Astro's checker and the production build, then exercised current content, a forced placeholder, and a supplied geometric photo at widths 320, 390, and 1440 pixels under the earlier project subpath.
 
 All nine browser cases passed the exact-name, Hebrew RTL, dedication, placeholder/photo state, asset-loading, zero-client-script, zero-external-request, overflow, and automated WCAG A/AA checks. All three variants remained readable with JavaScript disabled. The actual production build rejected a missing photo, changed name, and unsafe photo path. Fixture changes were isolated; deployable `dist` still contains only the approved minimal content.
 
@@ -26,12 +22,3 @@ ASTRO_TELEMETRY_DISABLED=1 npm run verify
 ```
 
 The temporary launcher used `/tmp/chromium --single-process --no-zygote --disable-gpu`. It is not part of the repository. On a normal development machine or GitHub runner, use the documented Playwright installation and `npm run verify` without the override. The same checked-in CI workflow subsequently passed on GitHub with the normal Playwright-managed Chromium runtime.
-
-## Publication evidence
-
-- Public repository: https://github.com/ghsi011/mirit-liba-mizrahi
-- Public site: https://ghsi011.github.io/mirit-liba-mizrahi/
-- First deployed source commit: `5f6372061b32f75c7379ca96fb60d8e6a720e594`
-- First successful workflow: https://github.com/ghsi011/mirit-liba-mizrahi/actions/runs/45383136759
-- Pages build type: GitHub Actions; HTTPS enforced.
-- No collaborators were invited. Public page content remains the approved minimal scope.

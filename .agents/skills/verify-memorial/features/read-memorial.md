@@ -6,7 +6,7 @@ Hebrew right-to-left reading, a readable dedication, mobile layout, and access w
 
 ## How to get to it (user POV)
 
-Open the memorial home at `/mirit-liba-mizrahi/`.
+Open the memorial home at `/mirit-leiba-mizrachi/`.
 
 ## Driving it with Playwright
 

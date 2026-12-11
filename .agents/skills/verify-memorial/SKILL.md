@@ -1,19 +1,19 @@
 ---
 name: verify-memorial
-description: Run and inspect the Mirit Leiba-Mizrahi memorial production page, photo states, and GitHub Pages deployment when verifying a change.
+description: Run and inspect the Mirit Leiba-Mizrachi memorial production page, photo states, and GitHub Pages deployment when verifying a change.
 ---
 
 # Verify the memorial
 
 ## Launch
 
-From the repository root with Node 24, run `npm ci` and `npx playwright install chromium`. Run `npm run verify` to build and drive the production page. The suite opens a private loopback server on an OS-assigned port for each content state. No accounts, credentials, or production data are required. A usable run prints `PASS current:` and checks the actual page at `/mirit-liba-mizrahi/`.
+From the repository root with Node 24, run `npm ci` and `npx playwright install chromium`. Run `npm run verify` to build and drive the production page. The suite opens a private loopback server on an OS-assigned port for each content state. No accounts, credentials, or production data are required. A usable run prints `PASS current:` and checks the actual page at `/mirit-leiba-mizrachi/`.
 
 For visual inspection after the build, start `npm run preview -- --host 127.0.0.1 --port 4321` and open the project subpath. Use the port printed by Astro. Do not reuse or stop another process.
 
 ## Doctor
 
-For a preview, request `http://127.0.0.1:4321/mirit-liba-mizrahi/` and confirm HTTP 200 and the exact title `מירית ליבה-מזרחי` in the HTML. For the automated run, its HTTP status, exact heading, and subpath checks identify the instance before the browser evidence is accepted. Do not substitute a type check or a root-path preview.
+For a preview, request `http://127.0.0.1:4321/mirit-leiba-mizrachi/` and confirm HTTP 200 and the exact title `מירית ליבה-מזרחי` in the HTML. For the automated run, its HTTP status, exact heading, and subpath checks identify the instance before the browser evidence is accepted. Do not substitute a type check or a root-path preview.
 
 ## Drive
 

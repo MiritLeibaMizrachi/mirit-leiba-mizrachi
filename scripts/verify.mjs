@@ -16,7 +16,7 @@ import { chromium } from "@playwright/test";
 import axe from "axe-core";
 
 const root = process.cwd();
-const base = "/mirit-liba-mizrahi/";
+const base = "/mirit-leiba-mizrachi/";
 const name = "מירית ליבה-מזרחי";
 const evidence = path.join(root, ".verification");
 await mkdir(evidence, { recursive: true });
@@ -120,6 +120,18 @@ async function inspect(directory, variant, expected) {
         name,
       );
       assert.equal(await page.locator("h1").count(), 1);
+      const latinName = page.locator(
+        '.memorial-name-latin[lang="en"][dir="ltr"]',
+      );
+      assert.equal(
+        (await latinName.innerText()).trim(),
+        "Mirit Leiba-Mizrachi",
+      );
+      assert.ok(await latinName.isVisible());
+      assert.equal(
+        await page.locator('link[rel="canonical"]').getAttribute("href"),
+        `https://miritleibamizrachi.github.io${base}`,
+      );
       assert.ok(
         await page
           .locator(".dedication p")

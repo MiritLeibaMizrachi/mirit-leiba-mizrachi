@@ -1,8 +1,8 @@
 # מירית ליבה-מזרחי
 
-[Open the memorial](https://ghsi011.github.io/mirit-liba-mizrahi/) · [Verification and deployment](https://github.com/ghsi011/mirit-liba-mizrahi/actions)
+[Open the memorial](https://miritleibamizrachi.github.io/mirit-leiba-mizrachi/) · [Verification and deployment](https://github.com/MiritLeibaMizrachi/mirit-leiba-mizrachi/actions)
 
-A small Hebrew memorial for Mirit Leiba-Mizrahi. Astro builds a static page with self-hosted typography and no tracking. The memorial is readable without JavaScript. The initial page contains only the approved name, dedication, and a labeled photograph placeholder.
+A small Hebrew memorial for Mirit Leiba-Mizrachi. Astro builds a static page with self-hosted typography and no tracking. The memorial is readable without JavaScript. The initial page contains only the approved name in Hebrew and English, dedication, and a labeled photograph placeholder.
 
 ## Run locally
 
@@ -13,7 +13,7 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed by Astro, including `/mirit-liba-mizrahi/`.
+Open the local URL printed by Astro, including `/mirit-leiba-mizrachi/`.
 
 Before sharing a change:
 
@@ -50,7 +50,7 @@ The repository and its history are public. Keep private family information, unap
 
 ## Deployment
 
-The public repository is `ghsi011/mirit-liba-mizrahi`. GitHub Pages uses **GitHub Actions** as its publishing source. The checked deployment workflow builds and publishes this project. In `astro.config.mjs`, `site` identifies the account and `base` identifies the project subpath. Keep both aligned with the repository.
+The public repository is `MiritLeibaMizrachi/mirit-leiba-mizrachi`. GitHub Pages uses **GitHub Actions** as its publishing source. The checked deployment workflow builds and publishes this project. In `astro.config.mjs`, `site` identifies the account and `base` identifies the project subpath. Keep both aligned with the repository.
 
 ## Ask a coding agent
 

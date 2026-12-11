@@ -14,7 +14,7 @@ Keep a static Astro site with Hebrew `lang="he"` and `dir="rtl"`. Use semantic H
 
 Only add browser JavaScript when a family-requested feature justifies it. Keep the memorial name, dedication, and photo or placeholder readable without it. Do not add tracking, external asset requests, forms, accounts, a CMS, frameworks, or dependencies for a content-only change. Explain a necessary architectural change before expanding the scope. Avoid single-use abstractions and duplicate content rules. Render content as escaped text; never inject raw HTML.
 
-All URLs must work at `/mirit-liba-mizrahi/`, not just the domain root. Use Astro's base path for public assets and its image pipeline for photographs.
+All URLs must work at `/mirit-leiba-mizrachi/`, not just the domain root. Use Astro's base path for public assets and its image pipeline for photographs.
 
 ## Verification
 
