@@ -105,18 +105,21 @@ h1 {
 }
 
 .portrait-space {
-  display: grid;
-  place-items: center;
+  position: relative;
   align-self: stretch;
   inline-size: 100%;
+  overflow: hidden;
+  background: #c9deec;
   border: 1px solid #cdcebd;
   border-block-end: 0;
 }
 
-.portrait-space span {
-  inline-size: 3.2rem;
-  block-size: 1px;
-  background: #b1b69c;
+.portrait-art {
+  position: absolute;
+  inset: 0;
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
 }
 
 figcaption {

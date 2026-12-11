@@ -151,6 +151,11 @@ async function inspect(directory, variant, expected) {
           "מקום לתמונה",
         );
         assert.equal(await page.locator("img").count(), 0);
+        assert.ok(
+          await page
+            .locator('.portrait-space[aria-hidden="true"] svg.portrait-art')
+            .isVisible(),
+        );
       } else {
         const photo = page.getByRole("img", {
           name: expected.photo.alt.trim(),
@@ -164,6 +169,7 @@ async function inspect(directory, variant, expected) {
           "Photo must respect the Pages project path",
         );
         assert.equal(await page.locator("figcaption").count(), 0);
+        assert.equal(await page.locator(".portrait-art").count(), 0);
       }
       await page.addScriptTag({ content: axe.source });
       const audit = await page.evaluate(async () =>
